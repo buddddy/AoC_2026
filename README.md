@@ -1,0 +1,1 @@
+Solutions for Advent of Code 2026. Each day consists of two parts.
