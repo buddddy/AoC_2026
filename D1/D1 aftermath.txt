@@ -1,0 +1,2 @@
+Could use Dictionaries instead of list of lists.
+Counter import simplifies everything.
