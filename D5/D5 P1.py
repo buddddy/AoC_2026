@@ -34,8 +34,8 @@ def push_button(button, number):
         # replaces the number with the button
         if button.isdigit():
             return int(button)
-        else:
-            return 0
+        
+    return 0
 
 
 number_of_presses = 3        
